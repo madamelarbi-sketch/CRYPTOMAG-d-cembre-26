@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CryptoMag – Numérique sous tension !</title>
+<meta name="description" content="CryptoMag Promo 2026 – Énergie, intelligence artificielle et cryptographie.">
+<style>
+:root{--green:#319b3d;--navy:#142743;--paper:#fff;--bg:#edf3ed}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#eaf5e8,#f3f6fa);font-family:Arial,Helvetica,sans-serif;color:var(--navy);min-height:100vh;display:flex;flex-direction:column}
+header{text-align:center;padding:22px 14px 12px}
+.brand{font-weight:900;letter-spacing:.12em;color:var(--green);font-size:clamp(15px,2vw,20px)}
+h1{font-size:clamp(23px,4vw,36px);margin:7px 0 4px}
+.subtitle{margin:0;color:#526174;font-size:clamp(13px,2vw,16px)}
+main{width:min(1100px,96vw);margin:12px auto 24px;flex:1;display:flex;flex-direction:column;align-items:center;gap:14px}
+.stage{width:100%;display:flex;align-items:center;justify-content:center;gap:14px}
+.page-wrap{width:min(72vw,760px);max-height:76vh;display:flex;align-items:center;justify-content:center;background:white;box-shadow:0 12px 35px #152b4426;border-radius:4px;overflow:hidden}
+.page-wrap img{display:block;max-width:100%;max-height:76vh;width:auto;height:auto;object-fit:contain}
+button{border:0;border-radius:12px;background:var(--green);color:white;font-size:30px;font-weight:700;width:48px;height:58px;cursor:pointer;box-shadow:0 3px 9px #173a2522}
+button:disabled{opacity:.35;cursor:not-allowed}
+.controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.counter{font-weight:700;min-width:120px;text-align:center}
+.progress{width:min(420px,80vw);height:7px;background:#d7e3d6;border-radius:10px;overflow:hidden}
+.progress span{display:block;height:100%;width:5.263%;background:var(--green);transition:width .2s}
+.hint{font-size:12px;color:#667487;text-align:center;margin:0}
+footer{text-align:center;padding:10px;color:#647286;font-size:12px}
+@media(max-width:600px){header{padding-top:15px}.stage{gap:5px}.page-wrap{width:78vw;max-height:68vh}button{padding:8px;width:40px;height:48px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">CRYPTOMAG · PROMO 2026</div>
+ <h1>NUMÉRIQUE SOUS TENSION !</h1>
+ <p class="subtitle">Énergie · Intelligence artificielle · Cryptographie</p>
+</header>
+<main>
+ <div class="stage">
+  <button id="prev" aria-label="Page précédente">‹</button>
+  <div class="page-wrap" id="pageWrap">
+   <img id="page" src="page-01.jpg" alt="Page 1 du journal CryptoMag">
+  </div>
+  <button id="next" aria-label="Page suivante">›</button>
+ </div>
+ <div class="controls"><span class="counter" id="counter">Page 1 / 19</span></div>
+ <div class="progress"><span id="bar"></span></div>
+ <p class="hint">Utilisez les flèches à l’écran ou les touches ← → du clavier pour feuilleter le journal.</p>
+</main>
+<footer>Un journal scientifique réalisé par les élèves · Promo 2026</footer>
+<script>
+const total=19; let current=1;
+const img=document.getElementById('page'), prev=document.getElementById('prev'), next=document.getElementById('next');
+const counter=document.getElementById('counter'), bar=document.getElementById('bar');
+function show(n){
+ current=Math.max(1,Math.min(total,n));
+ const file=`page-${String(current).padStart(2,'0')}.jpg`;
+ img.src=file; img.alt=`Page ${current} du journal CryptoMag`;
+ counter.textContent=`Page ${current} / ${total}`;
+ prev.disabled=current===1; next.disabled=current===total;
+ bar.style.width=`${current/total*100}%`;
+}
+prev.addEventListener('click',()=>show(current-1));
+next.addEventListener('click',()=>show(current+1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1);});
+show(1);
+</script>
+</body>
+</html>

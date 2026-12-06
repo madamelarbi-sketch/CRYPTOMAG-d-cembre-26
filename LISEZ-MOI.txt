@@ -1,0 +1,15 @@
+CRYPTOMAG – PROMO 2026
+Numéro : NUMÉRIQUE SOUS TENSION !
+
+CONTENU
+- index.html : page de feuilletage du journal
+- page-01.jpg à page-19.jpg : pages du journal (issues du PDF fourni)
+
+PUBLICATION SUR GITHUB
+1. Décompressez ce ZIP sur votre ordinateur.
+2. Dans votre dépôt GitHub, choisissez Ajouter un fichier > Téléverser des fichiers.
+3. Sélectionnez index.html et toutes les images page-XX.jpg.
+4. Validez les modifications.
+5. Dans Paramètres > Pages, choisissez Déployer à partir d'une branche, branche principal, dossier /(racine), puis Enregistrer.
+
+Important : téléversez les fichiers contenus dans le dossier, pas le ZIP lui-même.
