@@ -1,12 +1,14 @@
 CRYPTOMAG – PROMO 2026
 NUMÉRIQUE SOUS TENSION !
 
-Cette archive a été recréée à partir du fichier PowerPoint fourni.
-Nombre de pages exportées : 19
+Archive créée à partir du PDF fourni.
+Nombre de pages : 19
 
-Publication sur GitHub :
-1. Décompresser ce ZIP.
+PUBLICATION SUR GITHUB
+1. Décompresser ce ZIP sur votre ordinateur.
 2. Dans le dépôt GitHub, choisir Ajouter un fichier > Téléverser des fichiers.
 3. Téléverser index.html et toutes les images page-XX.jpg à la racine du dépôt.
 4. Valider les modifications.
-5. Ne pas téléverser le ZIP lui-même et ne pas placer les fichiers dans un sous-dossier.
+5. Dans Paramètres > Pages, choisir la branche principal et le dossier /(racine).
+
+Important : téléversez le contenu du ZIP, pas le ZIP lui-même. Les noms page-XX.jpg doivent rester inchangés.
